@@ -1,0 +1,14 @@
+{{- /*
+  Mẩu ghi chú trong sổ tay của nhân vật: giấy kẻ dòng, chữ viết tay.
+  {{< so-tay >}}Nội dung ghi chú.{{< /so-tay >}}
+  Có tiêu đề (vd tên chủ sổ): {{< so-tay tieude="Sổ tay của Stella" >}}...{{< /so-tay >}}
+  Mỗi dòng trong nội dung nằm trên một dòng kẻ; xuống dòng giữ nguyên.
+*/ -}}
+<figure class="tq-notebook">
+  {{- with .Get "tieude" }}
+  <figcaption class="tq-notebook-title">{{ . | $.Page.RenderString }}</figcaption>
+  {{- end }}
+  <div class="tq-notebook-page">
+    {{ .Inner | .Page.RenderString (dict "display" "block") }}
+  </div>
+</figure>

@@ -11,6 +11,8 @@ layouts/_shortcodes/dau-chuong.html         đầu chương
 layouts/_shortcodes/ngat-canh.html          ◆ ◆ ◆
 layouts/_shortcodes/ghi-chu.html            ghi chú người dịch
 layouts/_shortcodes/trich-dan.html          khối trích dẫn
+layouts/_shortcodes/so-tay.html             sổ tay nhân vật (giấy kẻ dòng)
+layouts/_shortcodes/nghieng.html            khối in nghiêng nhiều đoạn
 ```
 
 ## hugo.toml

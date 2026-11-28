@@ -33,6 +33,10 @@
   --tq-line: #D9C9A8;
   --tq-selected: #EFE2C6;
   --tq-note-bg: #F6EBD3;
+  --tq-paper: #FFFBF1;
+  --tq-paper-rule: #C9D5DF;
+  --tq-paper-margin: #D9A3A0;
+  --tq-ink: #2E3B5E;
 }
 
 /* Đêm: quán trọ ban đêm */
@@ -59,6 +63,10 @@
   --tq-line: #343849;
   --tq-selected: #2A2E3D;
   --tq-note-bg: #232737;
+  --tq-paper: #1D2030;
+  --tq-paper-rule: #313850;
+  --tq-paper-margin: #6E434B;
+  --tq-ink: #C9D3EE;
 }
 
 /* auto: theo cài đặt sáng/tối của máy */
@@ -86,6 +94,10 @@
     --tq-line: #343849;
     --tq-selected: #2A2E3D;
     --tq-note-bg: #232737;
+    --tq-paper: #1D2030;
+    --tq-paper-rule: #313850;
+    --tq-paper-margin: #6E434B;
+    --tq-ink: #C9D3EE;
   }
 }
 
@@ -289,6 +301,61 @@ h1, h2, h3, h4,
   text-align: end;
   color: var(--tq-muted);
   font-size: 0.95rem;
+}
+
+/* Khối in nghiêng (shortcode nghieng) */
+.tq-italic {
+  font-style: italic;
+}
+
+/* Chữ đã nghiêng sẵn thì *...* bên trong dựng thẳng lại để vẫn nổi bật */
+.tq-italic em {
+  font-style: normal;
+}
+
+/* Sổ tay nhân vật (shortcode so-tay): giấy kẻ dòng, lề đỏ, chữ viết tay */
+.tq-notebook {
+  --tq-nb-line: 2rem;
+  margin: 2rem 0;
+  border: 1px solid var(--tq-line);
+  border-radius: 4px;
+  background: var(--tq-paper);
+  box-shadow: 0 2px 6px rgba(43, 33, 24, 0.12);
+  overflow: hidden;
+}
+
+.tq-notebook-title {
+  padding: 0.5rem 1.25rem 0.5rem 3.25rem;
+  border-bottom: 2px solid var(--tq-paper-margin);
+  font-family: "Patrick Hand", var(--tq-font-body);
+  font-size: 1.25rem;
+  color: var(--tq-ink);
+}
+
+.tq-notebook-page {
+  padding: var(--tq-nb-line) 1.25rem var(--tq-nb-line) 3.25rem;
+  background-image:
+    linear-gradient(to right, transparent 2.5rem, var(--tq-paper-margin) 2.5rem,
+                    var(--tq-paper-margin) calc(2.5rem + 1px), transparent calc(2.5rem + 1px)),
+    repeating-linear-gradient(to bottom, transparent 0, transparent calc(var(--tq-nb-line) - 1px),
+                              var(--tq-paper-rule) calc(var(--tq-nb-line) - 1px), var(--tq-paper-rule) var(--tq-nb-line));
+  font-family: "Patrick Hand", var(--tq-font-body);
+  font-size: 1.2rem;
+  line-height: var(--tq-nb-line);
+  color: var(--tq-ink);
+}
+
+/* Giữ chữ nằm đúng trên dòng kẻ: mọi khoảng cách là bội số của một dòng */
+.tq-notebook-page p,
+.tq-notebook-page ul,
+.tq-notebook-page ol {
+  margin: 0;
+}
+
+.tq-notebook-page p + p,
+.tq-notebook-page p + ul,
+.tq-notebook-page p + ol {
+  margin-top: var(--tq-nb-line);
 }
 
 /* ---------- 5. Chân trang ---------- */

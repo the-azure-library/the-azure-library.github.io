@@ -1,0 +1,11 @@
+{{- /*
+  In nghiêng cả một khối nhiều đoạn (hồi tưởng, giấc mơ, độc thoại...). Không khung, không viền.
+  {{< nghieng >}}
+  Đoạn thứ nhất.
+
+  Đoạn thứ hai.
+  {{< /nghieng >}}
+*/ -}}
+<div class="tq-italic">
+  {{ .Inner | .Page.RenderString (dict "display" "block") }}
+</div>

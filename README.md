@@ -67,6 +67,8 @@ thì dùng `{{< dau-chuong so="Chương I" ten="Tên chương" >}}`.
 | `ngat-canh` | Ngắt cảnh giữa hai đoạn (hiện `◆ ◆ ◆`) | `{{< ngat-canh >}}` |
 | `ghi-chu` | Chú thích/giải nghĩa của người dịch | `{{< ghi-chu >}}Nội dung chú thích.{{< /ghi-chu >}}` |
 | `trich-dan` | Trích dẫn thư, thơ, chữ viết trong truyện (tuỳ chọn `nguon`) | `{{< trich-dan nguon="Nguồn" >}}Nội dung.{{< /trich-dan >}}` |
+| `so-tay` | Mẩu ghi chú trong sổ tay nhân vật: giấy kẻ dòng, chữ viết tay (tuỳ chọn `tieude`) | `{{< so-tay tieude="Sổ tay của Stella" >}}Nội dung.{{< /so-tay >}}` |
+| `nghieng` | In nghiêng cả khối nhiều đoạn (hồi tưởng, giấc mơ, độc thoại) | `{{< nghieng >}}Đoạn 1.\n\nĐoạn 2.{{< /nghieng >}}` |
 
 Xem truyện đầu tiên **Alice Mare**
 (`content/docs/alice-mare/`) để có ví dụ đầy đủ.
@@ -142,7 +144,7 @@ content/
 layouts/
   _partials/docs/prev-next.html   override chương trước/sau theo truyện
   _partials/docs/inject/          hook head/menu/footer của bộ giao diện
-  _shortcodes/                    dau-chuong, ngat-canh, ghi-chu, trich-dan
+  _shortcodes/                    dau-chuong, ngat-canh, ghi-chu, trich-dan, so-tay, nghieng
 assets/styles/custom.css          CSS của bộ giao diện Thư Quán
 themes/hugo-book/                 theme gốc (submodule, không sửa)
 ```
