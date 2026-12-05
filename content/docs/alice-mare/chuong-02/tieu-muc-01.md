@@ -5,515 +5,512 @@ weight: 10
 
 {{< dau-phan >}}
 
-<!-- Chưa dịch — Chương II, tiểu mục 1.
-     Ngắt cảnh trong chương này dùng biểu tượng chìa khóa:  ngat-canh sym="🗝️"
+Bên kia cánh cửa là phòng của một người rất đỗi quen thuộc với mình. Trong góc phòng có hai chiếc giường khác màu được đặt cạnh nhau.
 
-What I found through the door was someone's room, one I was familiar with. In the corner were two beds of different colors, looking comfy next to one another.
+"Ô, Alice! Dậy rồi à? Chào buổi sáng!"
 
-"Oh! Alice! You're up? Good morning!"
+Một người vô cùng quen thuộc ở chính giữa căn phòng đang nhìn mình cười đầy ngây thơ. Mái tóc trắng dài gợn sóng điểm sắc đỏ-tím tối hơn màu mắt của cô bé. Là Letty. Nhưng sao cậu ấy lại ở đây...?
 
-A familiar person was smiling innocently at me from the middle of the room. White hair swept in a loose wave, with purplish-red highlights slightly darker than her eyes. It was Letty. Why was she here...?
+"Này, này này này! Tớ đang chán lắm ấy. Cậu lại đây chơi đi! Chơi nào, chơi thôi!"
 
-"Hey, hey hey hey! I'm really bored right now. So let's play! Let's play! Play play play!"
+Không chờ mình trả lời, Letty nắm tay mình vung vẩy lên xuống, lực tay của cô bé đánh tan những nghi hoặc trong lòng mình.
 
-Not waiting for an answer, she grabbed my hands and swung them up and down. The sheer force of it blew away the minor doubts I'd had.
+"Chơi đi! Chơi đi! Chơi đi!"
 
-"Play! Play! Play!"
+Cái kiểu mời gọi động tay động chân này đúng là Letty rồi... nhưng sao mình thấy không đúng lắm. Có gì đó là lạ.
 
-This sort of heavy-handed invitation was Letty, all right... and yet, I felt a discrepancy. Something was off.
+"Chơi chứ? Được rồi! Chúng ta chơi gì giờ? Hừm, để coi... A!"
 
-"Play? Okay! What should we play? Hm, let's see... Ah!"
+Vẫn không đợi mình trả lời, Letty vặn cổ sang một góc không thể tưởng tượng nổi, làm mình khẽ kêu lên.
 
-Still not giving me a chance to answer either way, she twisted her neck around to an inconceivable angle. I yelped a little.
+"Muốn mở tủ quần áo không?", cậu ấy hỏi bằng giọng cao hơn bình thường, ánh mắt ngây thơ. Letty đã thôi vung vẩy tay mình, nhưng chúng vẫn còn đau.
 
-"Wanna open the closet?", she asked with a higher-pitched voice than normal and an innocent look. She'd stopped swinging my hands, and I felt the pain in them.
+Mình chạy ra chỗ tủ quần áo để tránh xa Letty ra. Chiếc tủ phòng cậu ấy trông giống hệt cái ở phòng mình... Mở ra có sao không nhỉ?
 
-I ran to the closet to get away from Letty. It had the same design as the one in my room. ...Was it okay to just open it?
+Mình lo lắng nhìn Letty. Cổ cậu ấy cũng quay về đúng vị trí, và như thường lệ, cô bé nhìn mình cười. Hình như trong tủ của Letty có rất nhiều đồ chơi. Hôm nay mở tủ ra sẽ có gì nhỉ? Chắc là chúng mình sẽ chơi với mấy con búp bê, hoặc là -
 
-I looked back at Letty warily. Her neck was back in its typical position, and she smiled at me like usual. I recalled her closet had lots of toys in it. What would it be today? Maybe we'd play with dolls, or -
+Ngay lập tức, cả cơ thể mình bị chiếc tủ nuốt chửng, nói đúng hơn là chỉ có linh hồn mình bị hút vào. Những âm thanh chát chúa sắc nhọn đâm vào tai mình.
 
-In an instant, my body was sucked into the closet. To be exact, it felt more like just my soul was being sucked in. Sharp, metallic sounds rang in my ears.
-
-And I fell unconscious.
+Và nhận thức của mình tan biến.
 
 {{< ngat-canh sym="🗝️" >}}
 
-When I woke up, I was in a bed. But not a bed I had any memory of.
+Khi tỉnh dậy, mình đang nằm trên một chiếc giường, nhưng chiếc giường này không gợi cho mình bất kỳ ký ức nào cả.
 
-The pillow was hard as stone, and the blanket ragged and dusty. Even just adjusting my body slightly caused loud creaking. It was a crude bed which had me doubting if one could get any sleep in it.
+Gối trên giường cứng như đá, còn chiếc chăn thì rách nát và bụi bặm. Dù chỉ khẽ cử động thôi, chiếc giường này cũng phát ra tiếng cót két rất lớn. Một chiếc giường tồi tàn đến nỗi mình chẳng biết có ai có thể ngủ được trên đó không.
 
-I sat up and observed my surroundings. The wooden walls and floors were decayed and blackened in places. Mushrooms I didn't know the names of grew in the corner. Dust flew up with every step, telling me the room probably wasn't cleaned, ever. The air felt a little damp.
+Mình ngồi dậy quan sát xung quanh. Tường và sàn gỗ mục rữa, có chỗ còn ngả màu đen kịt rồi. Những cây nấm mình không biết tên mọc ở góc phòng. Bụi bay lên theo mỗi bước chân, chắc căn phòng này chẳng bao giờ được dọn dẹp tử tế. Không khí xung quanh cảm giác còn có chút ẩm mốc.
 
-Was this the World the White Rabbit spoke of? While it felt much closer to the real world than where I'd been before, it was odd to think that this room I had absolutely no memory of was "an embodiment of my heart." ...Maybe I only felt that way because I'd lost my memories in an accident?
+Đây có phải là Thế giới mà Thỏ Trắng nói không? Dù nơi này giống thế giới thực hơn hẳn chỗ mình ở ban nãy, nhưng thật khó để xem căn phòng hoàn toàn xa lạ này như "hiện thân của trái tim mình"... Chắc là vì mình bị mất hết ký ức sau vụ tai nạn?
 
-Maybe it would help me remember something, I thought as I opened up a small dresser nearby. Small berries and dry leaves were stored with care inside. I took one of the leaves, and when I turned it over, found something written on it in small letters. But I couldn't comprehend the words; the writing was too messy, I supposed.
+Chắc cái này sẽ giúp mình nhớ ra gì đó, mình vừa nghĩ vừa mở một chiếc tủ ngăn kéo nhỏ gần mình. Bên trong là quả mọng nhỏ và lá khô được bảo quản cẩn thận. Mình lật một chiếc lá lên thì thấy có chữ gì đó rất nhỏ được viết lên. Nhưng mình không đọc ra được chữ nào, có lẽ là vì chữ viết nguệch ngoạc quá.
 
-I gave the entire room a quick look, but it didn't get me any recalled memories, and I found nothing resembling a key. I sighed, getting a little tired.
+Mình nhìn nhanh cả căn phòng nhưng vẫn chẳng nhớ ra gì cả, cũng chẳng thấy có cái gì trông giống chìa khóa, đành thở dài một hơi với chút mệt mỏi.
 
-I went up to the window to see what it was like outside. Trees surrounded the house, completely blocking out the sky. Was it built in the middle of the forest? I put my hand to the window to try and open it and pushed forward.
+Mình lại gần cửa sổ để xem phía bên ngoài. Cả căn nhà được cây cối che lấp, hoàn toàn không thể nhìn lên trời. Nhà này được xây giữa khu rừng nào sao? Mình thử đẩy cửa sổ ra.
 
-Crack!
+Rắc!
 
-My hand alone pushed forward. The glass was shattered. It was only a light push, I thought... Could I not control my strength?
+Tay mình xuyên thẳng ra ngoài. Kính vỡ tan tành. Mình chỉ đẩy nhẹ có một cái thôi mà... Chẳng nhẽ mình không kiểm soát nổi lực sao?
 
-I carefully extracted my hand and found several small shards in my palm and wrist. I carefully plucked them out. Blood came out into little globes and dripped to the floor.
+Mình cẩn thận rút tay lại, thấy lòng bàn tay và cổ tay bị mấy mảnh kính nhỏ găm vào, bèn cẩn thận gỡ chúng ra. Máu rỉ ra thành từng giọt tròn rồi nhỏ xuống sàn.
 
-Oddly, I felt no pain. No, I guess that was normal for being in a dream. While it was surely my wrist, I was looking at it like it was someone else's.
+Thật kỳ lạ là mình chẳng thấy đau đớn gì cả. Không, có lẽ trong mơ thì như này là bình thường. Rõ ràng đây là cổ tay mình nhưng mình lại nhìn nó như thể đây là cổ tay người khác.
 
-I stared absentmindedly for a while, then remembered the key, and went to the door to try another room.
+Mình mất hồn nhìn nó một lúc, rồi sực nhớ ra chiếc chìa khóa, bèn đi vội về phía cánh cửa để thử ra phòng khác tìm.
 
-I twisted the doorknob, pushed and pulled, but the door didn't budge. I checked all over, but there was no keyhole or lock. After turning it somewhat roughly, it finally opened with a loud click.
+Mình vặn tay nắm cửa, nhưng dù kéo đẩy thế nào nó vẫn không buồn nhúc nhích. Kiểm tra cả một lượt cũng không thấy lỗ khóa hay ổ khóa gì cả. Vặn mạnh tay một hồi thì cuối cùng cửa cũng bật mở, kêu "cạch" một tiếng rõ to.
 
-As I went to go through the door, a pain shot through my temple like a surge of electricity and stopped me. Despite not feeling any pain when I was injured by the glass...
+Vừa đi qua cửa, một cơn đau như điện giật nhói lên nơi thái dương, cản bước mình lại, dù rõ ràng ban nãy mình không hề thấy đau đớn gì khi bị mấy mảnh kính cửa đâm...
 
 {{< nghieng >}}
 
-"There was a little, run-down house deep in the woods."
+"Có một căn nhà nhỏ tồi tàn nọ nằm sâu trong rừng."
 
-"In this little, run-down house lived a mother, a father, and a girl and boy."
+"Trong căn nhà nhỏ tồi tàn đó có một gia đình gồm bố, mẹ, một cô con gái và một cậu con trai."
 
-"Their lives were very needy. But the mother and father were kind. The girl was always hungry, but she did her best to endure it."
+"Gia đình nọ sống vô cùng thiếu thốn. Nhưng bố mẹ hai đứa trẻ rất tốt. Cô con gái lúc nào cũng đói cồn cào, nhưng luôn cố hết sức để chịu đựng."
 
 {{< /nghieng >}}
 
-As my ears buzzed, a voice seemingly reciting a storybook echoed through my head.
+Trong cơn ù tai, có một giọng nói như đang đọc câu chuyện cổ tích nào đó vang vẳng trong đầu mình.
 
-My forehead also ached during that time. But I couldn't sit around too much while I was making the White Rabbit wait. Ignoring the unpleasant metallic sounds, I pushed the door open and proceeded on.
+Trán mình cũng nhói đau, nhưng mình không thể nấn ná mãi trong khi Thỏ Trắng đang đợi được. Cố gắng ngó lơ những âm thanh chát chúa khó chịu kia, mình đẩy cửa mở ra để đi tiếp.
 
-The next room looked like a combined dining room and bedroom. In the center was a wooden table with three chairs around it. Beside the door I came through was a large dresser, and on the opposite end were two beds. It was a pretty big room.
+Căn phòng kế tiếp có vẻ vừa là phòng ăn, vừa là phòng ngủ. Ở chính giữa đặt một chiếc bàn gỗ với ba chiếc ghế xung quanh. Cạnh cánh cửa mình vừa bước qua là một chiếc tủ ngăn kéo lớn, còn ở đầu bên kia là hai chiếc giường. Một căn phòng khá rộng.
 
-The room was as dusty as the other one, but had a faint smell of something tasty. I checked the pot on the table and found a small quantity of berry soup. Past the table was another door, which clattered from time to time. It probably led outside, and was being blown by the apparent strong winds. Yet it was warm inside thanks to the fireplace being lit.
+Căn phòng này cũng bụi bặm y chang phòng trước, nhưng lại thoang thoảng mùi gì đó ngon lành. Mình kiểm tra chiếc nồi đặt trên bàn thì thấy có ít súp quả mọng. Băng qua bàn là một cánh cửa khác, thỉnh thoảng lại rung lạch cạch. Có vẻ cánh cửa này dẫn ra ngoài, và bên ngoài gió đang thổi mạnh. Nhưng nhờ lò sưởi đang cháy nên bên trong phòng vẫn ấm.
 
-...Was someone here recently?
+...Mới có ai ở đây sao?
 
-If the owner was here... I wondered what would happen if they caught me.
+Nếu chủ nhà vừa mới ở đây... Lỡ người ta bắt gặp mình thì sao?
 
-"Don't peer into people's hearts..." I pondered the advice the Cheshire Cat gave me before coming here.
+"Đừng cố moi móc trái tim của người khác..." Mình ngẫm lại lời khuyên của Mèo Cheshire trước khi đến đây.
 
-The Rabbit said that people's hearts became Worlds. So maybe the Cat was actually warning me not to enter any Worlds at all.
+Thỏ Trắng bảo mình trái tim của con người sẽ trở thành các Thế giới. Vậy có lẽ Mèo Cheshire lúc đó là đang cảnh báo mình đừng vào bất kỳ Thế giới nào chăng?
 
-...I didn't know. What should I believe?
+...Mình không biết nữa. Phải tin cái gì bây giờ?
 
-I let out a breath I didn't realize I needed to get out. I wouldn't come to an answer like this. Deciding I'd focus on finding the key for now, I went to the dresser right next to the door.
+Mình thở hắt ra một hơi, lúc này mới nhận ra nãy giờ mình đã nín thở. Cứ như này thì chẳng có câu trả lời đâu. Quyết định rằng bây giờ phải tìm ra được chìa khóa đã, mình đến chỗ cái tủ ngăn kéo ngay cạnh cửa.
 
-Come to think of it, when I found the key, how would I get back to that place? Maybe if I just went back under the covers, I'd...
+Mà nếu tìm được chìa khóa thì quay lại nơi kia kiểu gì nhỉ? Có lẽ là quay trở lại nằm dưới chăn là được...
 
-"...There, wrong."
+"...Chỗ đấy, sai rồi."
 
-"Huh? ...Whoa!"
+"Hả? ...Á!"
 
-I reflexively backed away from the voice, whoever it was, and fell on my bottom. Taking another look, I noticed what looked like eyes floating slightly above me.
+Mình theo phản xạ lùi ra xa khỏi giọng nói rồi ngã ngồi phịch xuống. Nhìn lại lần nữa thì thấy thứ gì trông như đôi mắt đang lơ lửng ngay phía trên mình.
 
-...This was a dream world. I went in intending to not be surprised if anything unusual spoke, but I just wasn't expecting a dresser to.
+...Đây là thế giới giấc mơ mà. Lúc vào đây mình đã định sẽ không ngạc nhiên nếu có thứ gì kỳ lạ biết nói, chỉ là không ngờ cả một cái tủ ngăn kéo cũng nói được thôi.
 
-It had said "not there," albeit in a sort of broken way. Maybe this dresser knew where the key was. So I asked, still on my rear end, "Hey, do you know anything about a key?"
+Nó vừa nói "không phải chỗ đấy", dù giọng hơi đứt quãng. Có vẻ cái tủ ngăn kéo này biết chìa khóa ở đâu, nên mình vẫn ngồi bệt dưới sàn mà hỏi nó: "Này, cậu có biết gì về chìa khóa không?"
 
-But the dresser ignored me, its eyes shooting left and right. "Medal, none. None, none..."
+Nhưng cái tủ ngăn kéo không quan tâm tới mình, đôi mắt của nó hết đảo sang trái lại sang phải. "Huy chương, không. Không, không..."
 
-It seemed to be looking for a medal... and wasn't in the mood to talk with me. I ignored it too, standing up and reaching for one of the top-most drawers of the dresser. However, as I was about to open it, a shrill scream in my ears denied me.
+Có vẻ nó đang tìm một chiếc huy chương... và không có tâm trạng tiếp chuyện mình. Mình cũng kệ nó luôn, đứng lên và với lấy một trong mấy ngăn kéo trên cùng của cái tủ. Nhưng vừa định mở ngăn kéo ra thì một tiếng hét chói tai vang lên ngay bên tai, ngăn mình lại.
 
-"Can I open your drawers if I find the medal?"
+"Nếu mình tìm được huy chương thì cho mình mở ngăn kéo của cậu nhé?"
 
-After a brief silence, its shifting eyes landed straight on me, staring intently.
+Sau một khoảng ngắn im lặng, đôi mắt đảo lia lịa của nó cũng nhìn chằm chằm thẳng vào mình với vẻ suy tính.
 
-"...Medal."
+"...Huy chương."
 
-...Could I take that as a yes?
+...Chắc là đồng ý nhỉ?
 
-After searching the room for a while, I noticed a memo underneath the wooden table. Likely from someone living here. I slowly read it aloud.
+Sau một hồi tìm kiếm khắp căn phòng, mình nhặt được một mảnh giấy ghi chú dưới chiếc bàn gỗ, có vẻ là của ai đó sống ở đây. Mình chậm rãi đọc to lên.
 
-"...To my family: Do you know where my gold medal is? I had it in my pocket before bed... If you find it, put it in the very top dresser drawer on the left side. - Dad"
+"...Gửi cả nhà: Mọi người có biết chiếc huy chương vàng của bố ở đâu không? Trước khi đi ngủ bố để trong túi... Nếu tìm được thì đặt vào ngăn kéo trên cùng bên trái nhé. - Bố"
 
-I thought. "In his pocket before bed... Maybe one of those beds?"
+Mình ngẫm nghĩ. "Để trong túi trước khi đi ngủ... Chắc là ở chỗ mấy cái giường kia?"
 
-Two beds sat in the corner of the room. They were just as crude as the one I woke up in, so they creaked and sunk down when I got on top of them.
+Hai cái giường ở góc phòng cũng tồi tàn y chang cái mình nằm lúc mới tỉnh lại ở đây, nên lúc mình leo lên, chúng cũng lún xuống và kêu cót két.
 
-"Here it is."
+"Đây rồi."
 
-Reaching my hand in the gap between the bed and wall, I touched something cold and hard that wasn't the floor. Carefully using my sense of touch, I picked it up. A gold medal with a picture of an unknown building engraved on it. This was what that dresser wanted.
+Với tay về phía khoảng hở giữa giường và tường, mình chạm phải thứ gì đó cứng và lạnh mà không phải sàn nhà. Mình cẩn thận nhặt nó lên, là một chiếc huy chương vàng có khắc hình một tòa nhà nào đó. Chính là cái mà cái tủ kia cần.
 
-Wiping the dust off my sleeve, I returned to the dresser. Putting it in the top-left drawer as the memo instructed, its floating eyes closed and it shouted happily. Must have been the right medal.
+Mình lấy tay áo lau hết bụi trên chiếc huy chương rồi quay lại phía cái tủ, đặt nó vào ngăn kéo trên cùng bên trái như lời dặn trong mảnh giấy ghi chú. Cái tủ nhắm đôi mắt lơ lửng của nó lại rồi hét lên sung sướng, chắc là đúng cái huy chương nó muốn tìm rồi.
 
 {{< ngat-canh sym="🗝️" >}}
 
-I was allowed to examine all the drawers then, but found nothing that looked to be the key. It had evidently been a fool's errand.
+Sau đó mình được phép kiểm tra tất cả ngăn kéo, nhưng không tìm được gì trông giống chìa khóa, đúng là công cốc mà.
 
-"...Medal, thanks," the dresser suddenly said to me. "Dad, be glad."
+"...Huy chương, cảm ơn," cái tủ ngăn kéo kia đột nhiên bảo mình. "Bố, rất vui."
 
-...Father.
+...Bố.
 
-I was so busy with looking for the key that I had no time to think about my parents. I was struck with an indefinable emptiness again. Even in this house, for what it was, a mother, father, and child seemed to have eaten together around this table. Judging from the number of beds, it was just those three.
+Mình bận đi tìm chìa khóa tới nỗi không có thời gian nghĩ về bố mẹ mình. Cảm giác trống rỗng khó tả ấy lại ập đến. Dù căn nhà có tồi tàn thế này, có vẻ bố, mẹ và đứa con vẫn từng ngồi quanh chiếc bàn này ăn cùng nhau. Nhìn số lượng giường trong nhà thì có vẻ là chỉ có ba người thôi.
 
-"...A family of three?"
+"...Một gia đình ba người?"
 
-A niggling feeling. Who lived here, exactly...?
+Có gì đó cứ gợn gợn trong lòng mình. Rốt cuộc ai đã sống ở nơi này...?
 
-"Dad, mom... daughter, Rick."
+"Bố, mẹ... con gái, Rick."
 
-The dresser responded to my mumbling. Daughter, and... Rick?
+Cái tủ ngăn kéo kia phản hồi lại những câu mình lẩm bẩm. Con gái, và... Rick?
 
-"By daughter, you mean... Letty?"
+"Con gái, ý cậu là... Letty?"
 
 "Letty, Rick, Letty, Rick, Letty..."
 
-The dresser kept repeating itself. As it went on, I recalled what happened before I arrived here. Before I woke up in this house - I met Letty.
+Cái tủ ngăn kéo cứ lặp đi lặp lại như vậy. Rồi dần dần, mình nhớ lại chuyện xảy ra trước khi đến đây. Trước khi tỉnh dậy trong căn nhà này - mình đã gặp Letty.
 
-The White Rabbit said that "the hidden side of Alice's heart becomes a World," but why was Letty there? And if this was a World based on my heart, I would have liked to see something that felt at least a little familiar. It was strange how I'd never seen any of this before, how it all seemed distant to me. Doubt after doubt surfaced and fell.
+Thỏ Trắng nói với mình rằng "góc khuất trong trái tim của Alice sẽ trở thành một Thế giới", nhưng sao Letty lại ở đấy? Và nếu nơi này là Thế giới dựa trên trái tim mình, mình đáng ra phải thấy cái gì đó có chút quen thuộc rồi chứ. Nhưng trái lại cái gì ở đây cũng có vẻ xa lạ với mình. Từng mối nghi ngờ thi nhau nổi lên rồi dập tắt trong mình.
 
-Wait. Actually, he said "an" Alice, didn't he?
+Đợi đã. Thực ra ngài ấy nói là của "một" Alice nhỉ?
 
-...What if I wasn't the only Alice?
+...Nếu mình không phải Alice duy nhất thì sao?
 
-In that case, maybe this was Letty or Rick's World. Realizing that, I decided I would leave the house to look for the two of them. In any event, I couldn't find the key anywhere in here.
+Nếu vậy thì đây có lẽ là thế giới của Letty hoặc Rick. Vậy thì phải ra khỏi nhà tìm hai người đó mới được. Đằng nào thì cũng không tìm được chìa khóa ở trong nhà rồi.
 
-I turned the knob on the other door, but it wasn't opening, just making a low sound. Next, I twisted the knob and pushed forcefully against the door with my weight, but this time I was too forceful, and my body flung to the ground.
+Mình xoay tay nắm của chiếc cửa còn lại, nhưng cửa không mở ra, chỉ phát ra một âm thanh trầm thấp. Mình vặn tay nắm rồi dồn toàn bộ sức lực đẩy cửa, nhưng do dùng quá nhiều lực nên cả người ngã nhào xuống đất.
 
 "..."
 
-I sighed, sat up, and shook off some dirt. Looking around, I saw innumerable trees around the house, echoing eerily every time the wind came through. ...Yes, this seemed to be a forest, all right.
+Thở dài một hơi, mình đứng dậy phủi phủi bớt bụi bẩn. Xung quanh ngôi nhà này là vô số cây bao phủ, vọng lại những tiếng rùng rợn mỗi khi gió thổi qua... Phải rồi, đây chắc là trong rừng.
 
-I walked quickly down the sole path through the trees. Oddly, there was only this path going straight ahead, so my fear of possibly being lost soon vanished.
+Mình cất bước men theo con đường duy nhất băng qua rừng cây. Lạ cái là chỉ có con đường này là dẫn mình về phía trước, nên nỗi sợ bị lạc đường chẳng mấy chốc đã tan biến.
 
-It was like I was being guided somewhere. And I simply followed those directions.
-
-{{< ngat-canh sym="🗝️" >}}
-
-After walking for a while, I found a large sign and a small figure up against it. Could it be...? I ran over and confirmed it was Letty. She was huddled up and staring into space, maybe not noticing me.
-
-"Are you okay, Letty?"
-
-"...I'm thirsty... Rick..."
-
-I grabbed her shoulders and shook her, but she just wasn't going to notice me. She just repeatedly said she was thirsty. If I went back to the house, I might find water. I wasn't especially confident in that, but I didn't want to leave Letty wanting.
-
-"Stay here, Letty. I'll bring some water."
-
-Letty didn't respond. She just trembled like she was terrified, the ribbons on her chest shaking. I patted her head, then hurried back the way I came.
-
-Back at the house I left just ten or twenty minutes ago, I found a well I failed to notice earlier, obscured by thick vegetation. I looked down nervously; there was clear water down at the bottom.
-
-I grabbed the bucket next to the well and carefully filled it with water. I was glad to have obtained water so much quicker than I expected, but that relief only lasted a moment.
-
-"...I can't take it like this."
-
-It seemed impossible to detach the bucket firmly attached to the well. Maybe there was something in the house I could use to get the water in this bucket to Letty.
-
-I slipped past the door which I'd forgotten to close earlier. After a short search, I found a small cup with some cracks. There was writing on the bottom, but it was squiggly, like worms; I couldn't comprehend it.
-
-Finding no better methods, I had to take what I could get. I just needed to get some water to Letty quickly... So I transferred only a small amount of the water from the bucket to the cup and carried it back to Letty, careful not to spill any.
+Cứ như là bị dẫn đường vậy, mình chỉ đơn giản là đi theo thôi.
 
 {{< ngat-canh sym="🗝️" >}}
 
-Letty looked about the same as before, trembling and staring into space. I gently brought the cup of water to her hands.
+Đi một lúc thì mình thấy một tấm biển lớn, có một bóng người nhỏ nhắn đang tựa vào đó. Có lẽ nào...? Mình chạy lại gần, đúng là Letty rồi. Cô bé ngồi co ro, mắt nhìn chằm chằm vào khoảng không, có lẽ không để ý thấy mình.
 
-"...Water!" Letty suddenly swiped the cup from me and downed it all.
+"Cậu ổn chứ Letty?"
 
-"Ah... Allen! Allen, you brought me water? I was really parched. ...And there was no one else here."
+"...Em khát quá... Rick..."
 
-She smiled happily at me, calm after drinking the water, but then suddenly looked uneasy.
+Mình nắm lấy vai cô bé rồi lay nhẹ, nhưng xem ra cậu ấy không thấy mình, cứ lặp đi lặp lại là mình khát nước. Chắc là trong nhà kia có nước nhỉ. Dù không chắc chắn lắm nhưng mình cũng không muốn để Letty như vậy.
 
-"Hey... Allen, do you know where this is and why we're here?"
+"Cậu ở yên đây nhé Letty, mình sẽ mang nước đến."
 
-"Huh? Um... Well, I think this is a dream."
+Letty không trả lời, cứ run rẩy như thể đang rất sợ hãi, ruy băng trên ngực lắc liên hồi. Mình xoa đầu cậu ấy rồi nhanh chóng quay ngược lại con đường dẫn mình đến đây.
 
-"...A dream?"
+Quay lại căn nhà mình mới rời đi chừng mười, hai mươi phút trước, mình mới để ý thấy một cái giếng bị cây cỏ rậm rạp che khuất mà ban nãy mình bỏ sót. Mình ngờ vực nhìn xuống lòng giếng, đúng là có nước sạch ở dưới.
 
-I didn't understand a lot of what was going on myself, but seeing her so distraught, I just went and told her it was a dream. Letty was surprised, but also looked somewhat relieved.
+Mình lấy chiếc xô cạnh giếng rồi cẩn thận lấy đầy nước vào xô. Niềm vui khi kiếm được nước sớm hơn dự kiến kéo dài chẳng được bao lâu.
 
-"I see... it's a dream. Well, I was surprised. It looked exactly like where I used to live. This cup is from my house, too. Look, it has my name on it!"
+"...Mình không thể mang nước ra đấy như này được."
 
-She showed me the bottom of the cup. That was her name? Actually, it occurred to me that the dried leaves I saw carefully stored in the dresser after waking up here might have had the same pattern on them.
+Có vẻ không thể gỡ cái xô được gắn chặt vào giếng ra được. Chắc trong nhà có gì đó có thể dùng để lấy nước ra khỏi xô đem cho Letty uống.
 
-"It says Letty Amery. My mom taught me how to write my name, but I still wasn't very good at the time."
+Mình băng qua cánh cửa mà ban nãy quên đóng lại, tìm một tí thì cũng lấy được chiếc cốc nhỏ bị nứt đôi chỗ. Dưới cốc có chữ viết gì đó nhưng chúng ngoằn ngoèo như giun nên mình không đọc được.
 
-She tilted her head with some embarrassment. I sweated a little, worried it might go spinning again, but this Letty I was looking at was the one I knew.
+Thôi thì chẳng có cách nào hay hơn thì đành vậy, phải đưa nước cho Letty uống nhanh... Mình lấy ít nước ra khỏi xô vào cốc rồi cẩn thận đem đến cho Letty, hi vọng là nước không bị sánh ra ngoài.
 
-"Okay, let's play! I usually play with Rick in my dreams, so it'll be my first time playing with someone else!" She grabbed my arms cheerfully.
+{{< ngat-canh sym="🗝️" >}}
 
-"...Oh, yeah, Rick. We need to look for him too. I bet he's feeling lonely right now. Also... I don't want to be here."
+Letty vẫn run rẩy và nhìn chằm chằm vào khoảng không như vừa nãy. Mình nhẹ nhàng đưa cốc nước vào tay cậu ấy.
 
-I thought she'd swing my arms around as usual, but sadly, Letty's head just sank down.
+"...Nước!", Letty đột nhiên giật chiếc cốc khỏi tay mình rồi uống hết.
 
-"...Don't leave me alone, okay?"
+"A... Allen! Allen mang nước cho tớ sao? Tớ khát muốn chết... Mà ở đây chẳng có ai khác cả."
 
-I grabbed Letty's small hands tightly. They were kind of warm.
+Cô bé nhìn mình cười vui sướng. Uống nước xong thì Letty cũng bình tĩnh trở lại, nhưng rồi đột nhiên lại có vẻ khó chịu.
 
-"We'll look together. I'm kind of looking for something, too," I informed her, also trying to encourage her a little. She looked up and slowly nodded after a bit of hesitation.
+"Này... Allen, cậu có biết đây là đâu và tại sao chúng mình lại ở đây không?"
 
-Glad to see Letty cheering up slightly, I said "let's go" and took her hand. But the path past the sign wasn't like the straight path I'd been on thus far; it was split like a tree branch, the paths weaving through the forest like snakes.
+"Hả? Ừm... chắc đây là mơ đó."
 
-Just as I stopped to think about how to proceed, I felt a pain in my temple again.
+"...Mơ sao?"
+
+Mình cũng chẳng hiểu lắm chuyện gì đang xảy ra, nhưng thấy Letty bất an như vậy cũng chỉ biết trấn an rằng đây là mơ. Letty rất bất ngờ, nhưng trông cũng bớt căng thẳng hơn.
+
+"Ra vậy... là mơ thôi. Bất ngờ quá, nơi này trông y hệt nơi hồi trước tớ sống. Cốc này của nhà tớ luôn này. Coi này, tên tớ còn được viết trên đấy nữa!"
+
+Cô bé cho mình nhìn đáy cốc. Thì ra là tên của cậu ấy sao? Mình chợt nghĩ, chữ viết trên đống lá khô được cất cẩn thận trong chiếc tủ ngăn kéo mà mình thấy lúc mới tỉnh dậy hình như cũng giống mấy chữ trên cốc.
+
+"Là Letty Amery. Mẹ tớ dạy tớ cách viết tên của mình, nhưng hồi đấy chữ tớ chưa đẹp lắm."
+
+Cậu ấy khẽ nghiêng đầu hơi xấu hổ. Mình toát chút mồ hôi, sợ cái cổ ấy lại xoay tít lần nữa, nhưng Letty trước mặt mình đúng là Letty mà mình biết.
+
+"Okay, chơi thôi! Thường trong mơ tớ hay chơi với Rick, nên đây là lần đầu tớ chơi với người khác đấy!", Letty vui vẻ nắm lấy tay mình.
+
+"...Ồ, đúng rồi, nhắc đến Rick, tụi mình cũng phải đi tìm anh ấy nữa. Chắc giờ anh ấy cô đơn lắm... Với lại, tớ cũng không muốn ở đây."
+
+Mình cứ nghĩ cậu ấy sẽ vung tay mình như mọi khi, nhưng buồn thay, lần này Letty chỉ cúi gằm đầu xuống.
+
+"...Đừng bỏ tớ một mình nhé?"
+
+Mình nắm đôi tay nhỏ nhắn của Letty thật chặt, chúng thật ấm áp làm sao.
+
+"Chúng mình sẽ cùng đi tìm cậu ấy, tớ cũng đang cần tìm một thứ." Mình cố động viên cậu ấy. Letty ngẩng đầu nhìn mình rồi sau một thoáng ngập ngừng cũng chậm rãi gật đầu.
+
+Mừng vì Letty cuối cùng cũng vui lên được một chút, mình khẽ bảo "đi thôi" rồi nắm tay cậu ấy. Nhưng con đường đằng sau tấm biển kia không thẳng một mạch như đường ban nãy mình đi, mà lại rẽ nhiều như nhánh cây, ngoằn ngoèo như rắn.
+
+Định dừng lại nghĩ xem đi tiếp như thế nào thì một cơn đau lại dội lên nơi thái dương của mình.
 
 {{< nghieng >}}
 
-"It happened very suddenly. Her mother, as if a changed person, began treating her daughter coldly."
+"Thật đột ngột làm sao. Mẹ cô bé, như biến thành một người khác, bắt đầu đối xử với cô bé rất lạnh lùng."
 
-"As soon as her father went out, her mother dragged the girl out into the woods, and told her this:"
+"Ngay khi người bố đi ra ngoài, người mẹ kéo cô bé đi vào rừng rồi bảo:"
 
-""There's no more food for you. You can't come back home.""
+""Không còn đồ ăn cho mày nữa đâu, mày không thể quay về nhà được nữa.""
 
 {{< /nghieng >}}
 
-"Are you okay, Allen?"
+"Cậu không sao chứ Allen?"
 
-Letty's concerned voice brought me back to my senses. I heard that voice in my head again. From Letty's dubious look, I could only assume I was the only one who heard it.
+Giọng nói lo lắng của Letty kéo mình quay lại thực tại. Mình lại nghe thấy cái giọng kia nữa rồi. Nhìn vẻ mặt của Letty thì có vẻ có mỗi mình nghe được giọng đó thôi.
 
-"...I'm fine. Let's go. Make sure you don't fall behind."
+"...Tớ không sao. Đi tiếp thôi, đừng để bị lạc đằng sau đấy."
 
-I'd unconsciously brought my hand to my forehead to curb the pain, so I took it away and grabbed Letty's again. We navigated the twisty paths using instinct alone.
-
-{{< ngat-canh sym="🗝️" >}}
-
-"...My house was deep in the forest. There were lots of animals, and the air was really nice. I was always hungry, but I still loved it."
-
-Letty had suddenly begun to talk about her old home.
-
-"Is that the house next to the well?"
-
-"Yes! That's my house. Mother, father, and me and Rick lived there. ...But my mother wasn't my real mother."
-
-So that was the house Letty lived in, as the dresser said. Then something was definitely strange - but no, I couldn't quite identify what it was.
-
-"Father said my real mother passed away from an illness. And... she liked to tease me, so I didn't like my new mother."
-
-Letty's face scrunched up like she ate a really sour grapefruit.
-
-"She used to be nice. But she just suddenly got mean. I bet she was cursed and turned into a witch. She'd grab my hand and drag me into the dark forest. The first time she left me there, I couldn't help but get thirsty."
-
-I felt some of the warmth leaving Letty's hand. Perhaps when she was trembling before at the sign, she was remembering those times.
-
-"But whenever I'm sad or lonely, Rick is always with me. He'll always talk to me. From good morning to good night. And if I'm teased, he'll get revenge for me. He's a very, very strong boy."
-
-After saying this, she came to a stop and stared at something. I followed her gaze. A white bird was resting atop a branch low enough to reach.
-
-"It's a birdie!"
-
-Immediately, Letty let go of my hand and ran over. The bird didn't flee, and even let Letty pet it, closing its eyes pleasantly. I approached Letty and the bird.
-
-"Thataway is the same. But that way is different."
-
-...The bird spoke. But there was a lesser element of surprise than with the dresser, so I didn't go flying back or anything this time.
-
-"Hm? Well, yeah, I'm Letty, and he's Allen. So we are different!"
-
-Letty must have understood this was all happening in a dream, as she had no problem going completely with its logic. She was just carrying a conversation with the bird.
-
-"Everyone different, everyone good. But everyone wants to be the same. In the end, though, can't be," the bird stated confusingly. Letty had a curious look.
-
-The bird opened its eyes - black, swirling eyes that seemed more disconcerting the more you looked at them. It spoke to Letty.
-
-"Never two the same human. Looks similar, maybe. But look closer, and it's different. But you, exactly the same. Weird. Why?"
-
-"...Me?"
-
-With that, the bird flew out of Letty's palm.
-
-"Ah, wait!"
-
-Letty went chasing after the bird. ...Shoot, I let go of her hand. I hurried after her so she wouldn't get out of sight, but Letty was faster than me, and her shadow grew smaller and smaller among the trees.
-
-Following the rustling sounds, I finally saw her shadow stop. I slowed down a little and approached. "Letty?"
-
-...No.
-
-It was Rick standing in front of me. Though I was sure I was chasing Letty's shadow... I felt a vague theory I'd had being validated.
-
-"What is it? Why are you here, Allen?"
-
-"...Where's Letty?"
-
-"Letty's saying good night now. It's very dark around here with all the trees, and Letty hates dark places," Rick responded as coolly as ever.
-
-"I've never seen you and Letty next to each other. Letty said you're always together. But... there were only three beds in that house."
-
-Rick didn't respond. I finally saw the problem here.
-
-...If the parents, Letty, and Rick were living in that house, there would have to be four beds. Sure, two could arguably sleep in one bed, but with beds that size, it would be tough even for two kids.
-
-"Yes, that's right. You're correct. ...Because when I'm here, Letty is in my heart, saying good night. And vice versa."
-
-"...Why?"
-
-"Letty has many things she can't handle - pain, dark places, and so on. But none of that is an issue for me. So I take it in her place. ...That's surely the reason I was born."
-
-I bit my lip. This was probably the first time I'd seen Rick express this much emotion. ...So Letty and Rick weren't separate people, but split personalities.
-
-Yet, Letty and Rick's room at the facility had two beds. That contradiction was what was throwing me off.
-
-"It's all the witch's fault. All of it, all of it, all of it... I have to get revenge on that witch who bullies Letty. When I met Teacher earlier, he told me to back off, but... I can't do that."
-
-"Rick? ...Teacher?"
-
-As Rick went on muttering things, his skin and eyes were turning a sickly purple.
-
-Met Teacher... So he was here, too? I shook Rick's shoulders to try and get him to talk, but he pushed my hands away.
-
-"...Keep it secret from Letty."
-
-His face was swollen enough you could hardly distinguish the parts of it, but the strong, gentle voice, wherever it came from, was definitely Rick's. Then with an uncertain gait, Rick vanished into the forest.
-
-...I had to follow him.
-
-My legs moved before my brain. Even if this was a dream, I felt like even when we woke up, Rick's face would stay all purple like that.
-
-My heartbeat quickened. I gasped for breath, and I grew uneasy. I had to stop Rick before he reached the witch. Hurry, hurry, hurry...
+Mình rút lại bàn tay vừa vô thức đặt lên trán do cơn đau để nắm tay Letty. Chúng mình dò đường đi hoàn toàn bằng trực giác.
 
 {{< ngat-canh sym="🗝️" >}}
 
-"Yahh!"
+"...Nhà tớ ở sâu trong khu rừng này. Có rất nhiều thú vật, với không khí cũng tốt nữa. Dù lúc nào cũng đói nhưng tớ vẫn yêu nơi đó lắm."
 
-As I recklessly ran down the forest paths, I crashed into someone and heard them scream. I thought for a moment I'd caught up to Rick, but it was Letty who'd fallen to the ground.
+Letty tự nhiên bắt đầu kể về nhà cũ của cậu ấy.
 
-"Oh, Allen! Sorry, I went on my own to chase the bird... Are you okay? You look like you're in a really bad way...!"
+"Có phải là căn nhà ở cạnh giếng không?"
 
-Letty, still on the ground, patted my head while I had my hands on my knees, out of breath. At that moment, I felt my chest tighten. ...What was this feeling?
+"Đúng rồi! Nhà tớ đó. Mẹ, bố, tớ và Rick sống ở đấy... Nhưng mẹ không phải là mẹ ruột của tớ."
 
-"...I haven't found Rick either. He's looked a little sad lately. But he seems to have so much fun when we're talking. ...I wonder why?"
+Vậy đó đúng là nhà Letty từng sống như lời của cái tủ ngăn kéo kia. Thế thì đúng là có gì đó rất kỳ lạ - nhưng mình không thực sự xác định được cụ thể nó là gì.
 
-Letty looked down again and brought her hand back from my head to her knees.
+"Bố bảo tớ là mẹ ruột tớ đã qua đời do ốm rồi. Và... mẹ mới rất thích trêu tớ, nên tớ không thích bà ấy."
 
-"Hey Allen, do you have someone important to you?", she abruptly asked.
+Mặt cậu ấy co rúm cả lại như vừa ăn quả bưởi rất chua.
 
-I searched my memories for an answer, but since I couldn't find a clear one, I just said nothing.
+"Bà ấy từng rất tốt. Nhưng đột nhiên lại trở nên xấu tính cực kỳ, cá là bà bị nguyền rủa rồi biến thành phù thủy. Bà ấy túm tay tớ rồi lôi tớ vào rừng tối. Lần đầu bị bà ấy bỏ lại ở đó, tớ chẳng làm được gì ngoài chịu khát."
 
-"Oh, that's right... You lost your memories. ...Sorry for asking you such a sad question..."
+Mình cảm thấy tay Letty như lạnh đi một chút. Có lẽ ban nãy cậu ấy run lẩy bẩy trước tấm biển là vì nhớ lại những chuyện này.
 
-She patted me head again apologetically. When I was alone, I just had to put up with my unending emptiness, but now Letty was here consoling me. It was a nostalgic scene somehow, and gave my heart a little peace.
+"Nhưng lúc nào buồn hay cô đơn, Rick cũng ở cùng tớ. Anh ấy luôn nói chuyện với tớ, từ lúc chào buổi sáng tới lúc chúc ngủ ngon. Và nếu bị trêu thì Rick cũng sẽ đáp trả cho tớ. Anh ấy thực sự rất rất mạnh mẽ."
 
-"It's fine. Thanks, Letty. ...We need to go find Rick."
+Letty nói xong thì ngừng lại nhìn chăm chú vào thứ gì đó. Mình đưa mắt nhìn theo, là một chú chim trắng đậu trên một cành cây sà xuống thấp, vừa tầm với.
 
-I held out my hand, and she took it with a big nod. Her hand seemed significantly colder than when I first held it.
+"Là một chú chim!"
 
-"Looking for something?", a voice whispered from behind. A chill went down my spine.
+Letty ngay lập tức thả tay mình ra chạy lại chỗ chú chim. Chú chim không trốn đi, thậm chí còn để cậu ấy vuốt ve nó mà thoải mái nhắm mắt lại. Mình tiến lại gần Letty và con chim.
 
-"Did you say something, Allen?"
+"Đằng này thì vẫn thế rồi. Nhưng đằng ấy thì khác."
 
-"Nope, that'd be me!"
+...Con chim cất lời. Nhưng bớt gây bất ngờ hơn cái tủ ngăn kéo, nên mình cũng không có phản ứng gì như lùi lại tránh xa cả.
 
-Suddenly, a bipedal cat in a hood appeared before us.
+"Hửm? Ừ thì, tớ là Letty, còn bạn ấy là Allen. Nên chúng mình khác nhau đó!"
 
-"Haven't seen you before. Hello, Alice. I'm the Cheshire Cat. How you doin'?"
+Letty thực sự nghĩ mọi chuyện là trong mơ nên mới không có vấn đề gì với việc tuân theo logic ở đây mà tự nhiên tiếp chuyện với chú chim kia.
 
-"...? My name's Letty. I'm not Alice," she denied, tilting her head curiously.
+"Mọi người khác nhau và đều tốt. Nhưng mọi người lại muốn là một, nhưng đến cuối lại không thể," chú chim nói một câu khó hiểu, làm Letty nhìn nó với vẻ tò mò.
 
-"Nah, you're Alice. You there, too. 'Cause I said so!" The Cat did a creepy laugh.
+Con chim mở mắt ra - đôi mắt đen cuộn xoáy, càng nhìn lâu lại càng thấy rờn rợn. Nó nói với Letty.
 
-"Found what you were looking for over there. Looked pretty tasty, so I aaalmost ate 'im up. But it wasn't quite time yet."
+"Không bao giờ có hai người giống nhau. Nhìn giống nhau thì có thể, nhưng nhìn kỹ thì khác. Nhưng cậu thì lại giống y hệt. Kỳ lạ thật, sao lại thế?"
 
-"Um, I'm looking for Rick, though? Rick isn't food."
+"...Tớ á?"
 
-"From your perspective, maybe! Ooh, and I get two helpings. Whatcha ma call that... one rock two birds?"
+Con chim nọ bay khỏi tay Letty.
 
-This cat was a wizard at making people uncomfortable. I grabbed Letty's hand with some force and walked past the Cheshire Cat.
+"A, đợi đã!"
 
-"Ooh, that's cold. Well, if yer cold, I recommend the fireplace. Mweeheeheehee!"
+Letty đuổi theo chú chim... Chết rồi, mình lỡ bỏ tay cậu ấy ra rồi. Mình vội đuổi theo để không để lạc mất cậu ấy, nhưng Letty chạy nhanh hơn mình. Bóng cô bé càng lúc càng nhỏ dần giữa rừng cây rộng lớn.
 
-The Cat's laughter echoed off the trees. I walked quickly down the path with Letty until we couldn't hear it anymore.
+Lần theo tiếng sột soạt, cuối cùng mình cũng thấy bóng cậu ấy dừng lại. Mình bước chậm lại gần. "Letty?"
+
+...Không phải.
+
+Là Rick đang đứng trước mặt mình, dù rõ ràng là mình đang đuổi theo bóng của Letty... Có cảm giác một giả thuyết mơ hồ của mình đang được xác nhận.
+
+"Có chuyện gì vậy? Sao cậu lại ở đây, Allen?"
+
+"...Letty đâu rồi?"
+
+"Letty nói chúc ngủ ngon rồi. Ở đây tối lại toàn cây thôi, mà Letty ghét chỗ tối lắm." Rick trả lời với vẻ ngoài điềm đạm thường thấy.
+
+"Tớ không bao giờ thấy cậu và Letty xuất hiện cùng nhau. Letty bảo hai cậu luôn ở cùng nhau, nhưng... trong nhà kia chỉ có ba chiếc giường thôi."
+
+Rick không trả lời. Cuối cùng mình cũng thấy được vấn đề.
+
+...Nếu bố mẹ, Letty và Rick cùng sống trong nhà thì phải có bốn chiếc giường. Cứ cho là có thể có hai người ngủ chung giường đi, nhưng cỡ giường trong nhà thì hai đứa trẻ cùng nằm cũng chật lắm.
+
+"Ừ, cậu nói đúng rồi... Vì khi tớ ở đây thì Letty sẽ lại ở trong tim tớ và nói chúc ngủ ngon, và ngược lại."
+
+"...Tại sao?"
+
+"Letty có nhiều cái em ấy không thể tự xử lý được - cơn đau, chỗ tối, vân vân. Nhưng tớ không gặp vấn đề gì với chúng cả, nên tớ sẽ thế chỗ em ấy... Đó chắc chắn chính là lý do tớ được sinh ra."
+
+Mình cắn môi, đây có lẽ là lần đầu mình thấy Rick biểu lộ cảm xúc nhiều như vậy... Vậy Letty và Rick không phải hai người khác nhau, mà là hai nhân cách cùng tồn tại trong cùng một người.
+
+Nhưng phòng của Letty và Rick ở tòa nhà lại có hai chiếc giường, một điều mâu thuẫn làm mình thấy không thuyết phục.
+
+"Tất cả là lỗi của mụ phù thủy đó. Tất cả, tất cả, tất cả mọi chuyện... Tớ phải trả đũa mụ phù thủy bắt nạt Letty. Ban nãy gặp Thầy, Thầy bảo tớ dừng tay, nhưng... tớ không làm được."
+
+"Rick? ...Thầy sao?"
+
+Rick cứ lẩm bẩm mãi, da và mắt cậu ấy dần chuyển sang một màu tím tái bệnh hoạn.
+
+Gặp Thầy... Vậy là Thầy cũng đã ở đây sao? Mình lay vai Rick cố kéo cậu ấy quay lại cuộc nói chuyện, nhưng cậu ấy đẩy tay mình ra.
+
+"...Giữ bí mật đừng cho Letty biết nhé."
+
+Mặt cậu ấy sưng vù cả lên mất hết cả hình dạng, nhưng giọng nói mạnh mẽ lại nhẹ nhàng kia, dù phát ra từ đâu đi nữa, chắc chắn là của Rick. Rồi Rick loạng choạng bước đi, biến mất vào trong khu rừng.
+
+...Mình phải đi theo cậu ấy.
+
+Chân mình đã cất bước đi trước cả khi não kịp nghĩ. Dù đây có là mơ đi nữa, mình vẫn có cảm giác kể cả khi tỉnh dậy, mặt Rick cũng sẽ cứ tím tái như thế.
+
+Tim mình đập càng lúc càng nhanh. Mình thở dốc, càng lúc càng thấy khó chịu. Mình phải cản Rick lại trước khi cậu ấy đến chỗ của mụ phù thủy. Nhanh lên, nhanh lên nào...
 
 {{< ngat-canh sym="🗝️" >}}
 
-"Something smells sweet...", Letty remarked. Focusing on my nose, a faintly sweet smell like candy was wafting around.
+"Á!"
 
-"This way!"
+Trong lúc vội vàng đi theo con đường trong rừng, mình va phải ai đó rồi nghe thấy tiếng hét. Cứ ngỡ là đã bắt kịp Rick, nhưng hóa ra người vừa ngã xuống đất là Letty.
 
-"Ah! Letty!"
+"Ôi, Allen à! Tớ xin lỗi, ban nãy tớ tự ý bỏ cậu lại để đuổi theo con chim... Cậu không sao chứ? Trông cậu tệ quá...!"
 
-She brushed me off as I tried to stop her, and Letty ran off once again. I ran as fast as I could, determined not to lose sight of her this time. I was worried I might not last if I had to run for a long time, but her destination was closer than I was fearing.
+Letty, vẫn sõng xoài trên mặt đất, xoa đầu mình khi mình đặt tay lên đầu gối thở đứt hơi. Ngực mình chợt thắt lại... Cảm giác này là sao chứ?
 
-"...It's a candy house..."
+"...Tớ cũng không tìm được Rick. Dạo này trông anh ấy hơi buồn, nhưng lúc chúng mình nói chuyện trông anh vui lắm... Sao lại thế nhỉ?"
 
-Letty's eyes sparkled. Before us was a house made entirely of candy, just like the one in Hansel and Gretel. The sweet aroma was strong here, and I found myself drooling a little.
+Letty lại nhìn xuống, tay từ đặt trên đầu mình lại thu về đặt lên đầu gối cậu ấy.
 
-Letty's throat gulped, and she proceeded ahead. I followed as she approached the ominous-feeling house.
+"Allen này, cậu có ai đó cực kỳ quan trọng với bản thân không?", Letty đột nhiên hỏi.
 
-The front door was made of chocolate. When she put her hand to it, it started to melt slightly from her warmth. Letty stared at it curiously and licked the chocolate off her finger. I put my hand on the biscuit doorknob and tried to open the door.
+Mình tìm lại trong trí nhớ để đưa ra câu trả lời, nhưng vì cũng chẳng tìm được ký ức nào rõ ràng nên cũng không trả lời.
 
-"...Huh? It won't open?"
+"Ôi đúng rồi... Cậu mất hết ký ức rồi mà... Xin lỗi vì hỏi câu buồn như vậy..."
 
-All the doors in the World seemed to be like this, never just opening from a single turn of the knob. I thought I might have to get rough with it again, but a candy house was much more carefully constructed than a normal house, so it was hard for me to get the resolve. In the meantime, Letty turned the knob instead, and with a click, the door opened easily.
+Cậu ấy lại xoa đầu mình để hối lỗi. Mỗi khi ở một mình, mình phải chịu đựng sự trống rỗng bất tận, nhưng giờ đã có Letty trấn an mình. Có gì đó hoài niệm trong khung cảnh này làm tim mình yên bình hơn.
 
-"Hey, what? It's not locked! Let's go inside! I wonder if we could have just a few bites..."
+"Không sao đâu, cảm ơn Letty... Chúng ta phải đi tìm Rick thôi."
 
-Letty headed right into the house, smiling and wondering what she was going to eat. She'd been looking awfully sad, so maybe it would be good for her to take a nice break here...
+Mình chìa tay ra, Letty nắm lấy rồi gật đầu thật mạnh. Tay cậu ấy lạnh hơn rất nhiều so với lần đầu mình nắm.
 
-Oh, but if only the truth could be that sweet.
+"Tìm gì sao?", một giọng nói thì thầm từ đằng sau làm sống lưng mình lạnh toát.
 
-Letty immediately came to a stop, and her body froze up. I looked to her to see what was the matter. Her big eyes were opened wide, and the ribbons on her chest shook again. Following her gaze, I saw something in front of the fireplace, humanlike, black from head to toe, watching the fire burn.
+"Cậu vừa nói gì à Allen?"
 
-"...Why did you come back?", the black figure murmured without any movement.
+"Không, là ta đấy!"
 
-"I always put you far down unknown roads. At this point, I can't care for you. You'll only get hurt more. So then... why even come back?"
+Đột nhiên, một con mèo đứng bằng hai chân đội mũ trùm xuất hiện trước mặt chúng mình.
 
-"I... I don't... like this. Rick... h-hel... p..."
+"Chưa gặp ngươi bao giờ nhỉ. Xin chào, Alice. Ta là Mèo Cheshire. Khỏe chứ?"
 
-Letty's face turned pale as she intermittently repeated Rick's name; she seemed terribly afraid of the thing in front of her.
+"...? Tên tôi là Letty, không phải Alice," cô bé phủ nhận, nghiêng đầu tò mò.
 
-The black figure slowly turned around. I thought it was completely black, but an old woman's face was eerily there among the black mass.
+"Không, ngươi là Alice. Cả ngươi nữa, vì ta nói thế!" Con mèo cười quỷ dị.
 
-"That name again. Rick, Rick... Who is that you keep talking to? There's no one here but me, my husband, and you."
+"Ta tìm được thứ hai ngươi đang đi tìm ở đằng kia đấy. Trông ngon lành làm sao, suýýýt nữa là ta xơi luôn rồi. Nhưng mà chưa đến lúc."
 
-The old woman narrowed her eyes and glared at me, spitting out a low "...Disgusting."
+"Ừm, tôi đang đi tìm Rick mà? Rick có phải đồ ăn đâu."
 
-"! He exists! Rick definitely exists! Why - how can you..."
+"Từ góc nhìn của ngươi thì ừ có thể thế! Ồ, mà thế là ta được hẳn hai suất này. Người ta gọi là gì nhỉ... Một đích trúng hai tên?"
 
-Letty fell over and began to shake. I reached out to support her, and as I touched her back, Letty stopped shaking at once.
+Con mèo này đúng là chúa tể làm người ta cảm thấy không thoải mái mà. Mình nắm tay Letty kéo cậu ấy đi vượt qua Mèo Cheshire.
 
-...Letty's skin and eyes were turning purple. My body naturally stepped away from her.
+"Ô lạnh lùng thật đấy. Nếu lạnh thế thì thử lò sưởi xem. Mweeheeheehee!"
 
-"Evil witch... Why are you always, always doing these things?! I'm... going to protect Letty!"
+Tiếng cười của con mèo vang vọng khắp các tán cây. Mình kéo Letty đi thật nhanh cho đến khi cả hai không còn nghe được điệu cười đó nữa.
 
-The one who stood up looked like Letty, but their voice and tone could be none other than Rick's. ...He'd come to her aid.
+{{< ngat-canh sym="🗝️" >}}
 
-"...! Why, you!"
+"Mùi gì ngọt thế...", Letty nói. Mình cố ngửi, có mùi ngọt nhẹ như kẹo lan tỏa khắp không khí.
 
-The woman deemed a witch raised a large knife and brought it down toward Rick. I immediately pushed Rick out of the way, and shoved the witch toward the fireplace.
+"Lối này!"
 
-The fire engulfed the witch, and her body swelled red. Her shrill scream nearly blew out my eardrums. I covered my ears, but it felt like it was infiltrating my whole body.
+"A! Letty!"
 
-"...Rick? ...M-Moth... er..."
+Mình cố cản Letty lại nhưng cậu ấy gạt mình ra rồi lại chạy vụt đi. Mình đuổi theo thật nhanh, quyết tâm lần này không để mất cậu ấy. Mình lo là cứ phải chạy dài như này sẽ trụ không nổi, nhưng lần này điểm đến của cô bé lại gần hơn mình nghĩ.
 
-The swollen-purple Letty approached the fireplace as if to chase after the witch. The fire seemed to be growing. I reached out, worried for Letty's safety, and was hit with a massive headache.
+"...Là ngôi nhà kẹo ngọt..."
+
+Mắt Letty sáng lấp lánh. Trước mặt chúng mình là một ngôi nhà làm hoàn toàn bằng kẹo như trong truyện Hansel và Gretel. Mùi hương ngọt ngào ở đây rất mạnh, làm mình còn hơi chảy nước miếng.
+
+Letty nuốt nước bọt đánh ực, rồi bước lên phía trước. Mình theo sau cậu ấy, tiến về phía căn nhà mang cảm giác chẳng lành này.
+
+Cửa trước được làm bằng socola. Khi Letty đặt tay lên, nó bắt đầu hơi chảy ra do hơi ấm từ tay cô bé. Letty tò mò nhìn nó rồi liếm phần socola dính trên ngón tay. Mình đặt tay lên trên tay nắm làm bằng bánh quy và thử mở cửa.
+
+"...Hả? Không mở ra sao?"
+
+Mọi cánh cửa trong Thế giới đều như này nhỉ, không bao giờ mở ra chỉ bằng một lần vặn duy nhất. Mình tính lại phải mạnh tay như lần trước, nhưng một ngôi nhà kẹo được làm tỉ mỉ hơn nhà bình thường nhiều, nên mình không nỡ ra tay. Trong lúc đó, Letty vặn tay nắm cửa thay mình, cạch một tiếng, cánh cửa mở ra dễ dàng.
+
+"Này là sao? Cửa không khóa! Vào trong thôi! Không biết chúng mình ăn mấy miếng được không nhỉ..."
+
+Letty vào nhà, cười rồi tự hỏi không biết sẽ ăn gì. Ban nãy trông cậu ấy buồn lắm, có lẽ để cậu ấy nghỉ ở đây một lúc cũng tốt...
+
+Ôi, giá mà sự thật cũng ngọt ngào được như vậy.
+
+Letty ngay lập tức dừng lại, cả người cậu ấy đông cứng. Mình nhìn cậu ấy xem có chuyện gì. Đôi mắt to tròn của cô bé mở lớn, những dây ruy băng trên ngực lại run lẩy bẩy. Mình nhìn theo hướng cậu ấy, có một thứ gì đó trông giống người nhưng đen kịt từ đầu đến chân đang đứng trước lò sưởi nhìn ngọn lửa cháy.
+
+"...Sao lại quay lại?", bóng đen kia lẩm bẩm nhưng không nhúc nhích.
+
+"Lần nào tao cũng bỏ mày ở tít mấy con đường lạ hoắc tận đâu đâu rồi cơ mà. Tới nước này tao không lo cho mày được nữa, mày chỉ khổ thêm thôi. Vậy sao... còn quay về?"
+
+"C...Con không... thích chuyện này. Rick... c-cứ... u..."
+
+Mặt Letty trắng bệch khi cậu ấy liên tục nhắc tên Rick; có vẻ cậu ấy rất sợ thứ ở trước mặt mình.
+
+Bóng đen kia từ từ quay lại. Mình cứ nghĩ nó sẽ đen hoàn toàn, nhưng giữa mớ đen kịt nhầy nhụa kia là một khuôn mặt kỳ dị của một người phụ nữ lớn tuổi.
+
+"Lại là cái tên đó. Rick, Rick... Mày cứ nói chuyện với ai vậy hả? Nhà này chỉ có tao, chồng tao, và mày thôi."
+
+Người phụ nữ già nheo mắt lại rồi lườm mình, rít lên một câu: "...Kinh tởm."
+
+"! Anh ấy có tồn tại! Rick chắc chắn có tồn tại! Tại sao - sao mẹ có thể..."
+
+Letty ngã xuống đất, bắt đầu run rẩy. Mình lại gần để đỡ cậu ấy, và ngay khi mình chạm vào lưng cậu ấy, Letty lập tức ngừng run.
+
+...Da và mắt của Letty chuyển sang màu tím. Cơ thể mình theo phản xạ bước lùi ra xa.
+
+"Mụ phù thủy xấu xa... Sao lúc nào bà cũng làm những chuyện như này?! Tôi... phải bảo vệ Letty!"
+
+Người đứng lên trông giống như Letty, nhưng tông giọng đó chắc chắn là của Rick... Cậu ấy đến giúp Letty rồi.
+
+"...! Cái con này!"
+
+Người phụ nữ bị gọi là phù thủy giơ con dao lớn lên rồi bổ xuống phía Rick. Mình ngay lập tức đẩy Rick ra rồi đẩy mụ phù thủy về phía lò sưởi.
+
+Ngọn lửa bao trọn mụ phù thủy, cả cơ thể bà ta đỏ rực. Tiếng hét chói tai của mụ ta như muốn xé thủng màng nhĩ mình. Mình bịt tai lại, nhưng dường như tiếng hét ấy ngấm vào tận từng thớ thịt trên cơ thể mình.
+
+"...Rick? ...M-ẹ..."
+
+Letty lúc này đã tím tái sưng vù lại gần lò sưởi như để đuổi theo mụ phù thủy. Lửa càng lúc càng to hơn. Lo cho Letty, mình vươn tay ra, nhưng một cơn đau đầu dữ dội bất ngờ ập tới.
 
 {{< nghieng >}}
 
-"The woods were dark, and she didn't know her way back. The girl closed her eyes and thought."
+"Rừng rất tối, cô bé thì không biết đường về. Cô bé nhắm mắt lại nghĩ."
 
-""Why? Is it because I was weak? That's why there's no food for me?""
+""Tại sao? Là vì mình yếu đuối? Nên mới không có thức ăn cho mình?""
 
-"As she mumbled to herself, a lone boy talked to the girl."
+"Cô bé mải lẩm bẩm thì một cậu bé nói với cô."
 
-"..."I'll be strong, so you can be weak.""
+"..."Anh sẽ mạnh mẽ để em có thể yếu đuối.""
 
-"The girl was terribly surprised. And she said "Yes, that's right," before falling asleep."
+"Cô bé vô cùng kinh ngạc, rồi đáp 'Ừ, đúng thế' trước khi chìm vào giấc ngủ."
 
-"...The girl renounced having to face up to herself."
+"...Cô bé đã từ bỏ việc đối diện với chính mình."
 
 {{< /nghieng >}}
 
-...When I came to, the witch, Letty, and Rick were all gone.
+...Khi tỉnh lại thì cả mụ phù thủy, Letty và Rick đều đã biến mất.
 
-All that was left were giant, howling flames flying about like fish in water.
+Tất cả những gì còn sót lại là những ngọn lửa khổng lồ gào rít, bay lượn như cá bơi dưới nước.
 
-"Why..."
+"Tại sao..."
 
-Unable to process the situation, I just stared blankly. A small object gleamed at my feet, red in the light of the flames. It had the shape of a key.
+Không thể tiếp thu được tình hình hiện tại nên mình chỉ đành đứng nhìn vào khoảng không. Một vật gì đó nhỏ nhắn phát sáng dưới chân mình, một màu đỏ rực trong ánh lửa. Nó có hình dáng trông như chiếc chìa khóa.
 
-And it had been so hard to find when I was looking for it. Something akin to disgust welled up from my heart. The flames had spread from the fireplace to consume the candy house - to bake the whole thing.
+Vậy mà lúc mình cố công đi tìm thì nó lại khó tìm đến thế. Một cảm giác như ghê tởm trỗi dậy trong tim. Ngọn lửa lan ra từ lò sưởi đã nuốt chửng cả căn nhà làm bằng kẹo ngọt - nướng chín cả căn nhà.
 
-If this was a dream, I wanted to wake up. Praying for it, I touched the key at my feet.
+Nếu đây là mơ thì mình chỉ muốn tỉnh dậy. Vừa cầu nguyện như vậy, mình vừa cúi xuống chạm vào chiếc chìa khóa dưới chân.
 
 {{< ngat-canh sym="🗝️" >}}
 
 {{< nghieng >}}
-  "Oh, Allen. Bringing a book to your room again?"
 
-"Yeah, I'm at a really good part right now. I'm not going to be able to sleep if I don't know what happens."
+"Ôi, Allen lại mang sách về phòng à?"
 
-"Heehee... My, my. You'd better go to bed early, or you won't wake up in the morning. ...Good night, Allen."
-  
+"Dạ, con đang đọc đến đoạn hay ạ, nếu không biết diễn biến kế tiếp thì con không ngủ nổi."
+
+"Hehe... Ôi trời. Đi ngủ sớm đi nhé, không là sáng không dậy được đâu... Chúc ngủ ngon, Allen."
+
 {{< /nghieng >}}
 
-My senses were gradually sucked up, and my body was flung into darkness again. Was that a memory just now? I knew that woman who said good night to me and kissed me on the cheek.
+Mọi cảm giác của mình dần bị nuốt chửng mất, cả cơ thể vô lực rơi vào bóng tối. Vừa rồi có phải là một ký ức không? Mình biết người phụ nữ đã chúc mình ngủ ngon và hôn lên má mình.
 
-That's right... She was my ___.
--->
+Phải rồi... Đó chính là ____ của mình.
